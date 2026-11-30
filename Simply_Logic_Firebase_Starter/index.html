@@ -489,15 +489,14 @@ l.parentNode.insertBefore(s, l);
         <button class="chat-return-btn" id="chatReturnToVideo" type="button">↑ Video</button>
       </div>
       <div class="youtube-chat-frame">
-        <iframe
-          id="youtubeChatFrame"
-          title="Live Chat"
-          src="https://www.youtube.com/live_chat?v=lSLPmxkvoc4&amp;embed_domain=tamilplaytv.pages.dev&amp;dark_theme=1"
-          scrolling="yes"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allow="autoplay; encrypted-media"
-          allowfullscreen>
-        </iframe>
+       <iframe
+  id="liveFrame"
+  title="Simply Logic Studios live telecast"
+  src="https://stream2.zoloj.com/player?lang=tamil"
+  allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+  allowfullscreen
+  referrerpolicy="strict-origin-when-cross-origin">
+</iframe>
       </div>
     </section>
 
@@ -677,10 +676,11 @@ l.parentNode.insertBefore(s, l);
 
 
   /* Player 1 / Player 2 source switching */
-  const playerSources = {
-    player1: "https://stream2.zoloj.com/player?lang=tamil",
-    player2: "https://vkvideo.ru/video_ext.php?oid=1129805393&id=456239019"
-  };
+ /* Player 1 / Player 2 source switching */
+const playerSources = {
+  player1: "https://stream2.zoloj.com/player?lang=tamil",
+  player2: "https://vkvideo.ru/video_ext.php?oid=1129805393&id=456239019"
+};
   const player1Btn = document.getElementById("player1Btn");
   const player2Btn = document.getElementById("player2Btn");
 
